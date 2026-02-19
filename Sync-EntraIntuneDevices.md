@@ -30,7 +30,7 @@ Al iniciar el script, se solicitarán las credenciales del *App Registration*. E
 El script te pedirá una fecha en formato `YYYY-MM-DD`. Cualquier dispositivo cuya última sincronización sea anterior a esta fecha será marcado como **Inactivo**.
 
 > **Captura:** Prompt de entrada de fecha y confirmación.
-<img width="1309" height="440" alt="image" src="https://github.com/user-attachments/assets/b0c48316-cbdd-40ea-92b4-e242962d53d5" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/b0c48316-cbdd-40ea-92b4-e242962d53d5" />
 
 ---
 
