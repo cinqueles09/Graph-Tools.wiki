@@ -24,7 +24,7 @@ Explora las herramientas disponibles según su ámbito de aplicación:
 | **Identity & Users** | Gestión de usuarios, licencias y grupos dinámicos. | [[Users-Guide]] |
 | **Security & Compliance** | Auditoría de logs, alertas de seguridad y políticas. | [[Security-Tools]] |
 | **Reports & Analytics** | Extracción de datos de uso y reportes personalizados. | [[Reporting]] |
-| **Automation Flow** | Scripts para procesos programados y Webhooks. | [[Workflows]] |
+| **Automation Flow** | Scripts para procesos programados y automatizados. | [[Workflows]] |
 
 ---
 
