@@ -22,7 +22,7 @@ Para ejecutar esta herramienta, es necesario crear un **Registro de Aplicación*
 Al iniciar el script, se solicitarán las credenciales del *App Registration*. El diseño garantiza que los secretos no queden guardados en el historial de la consola.
 
 > **Captura:** Introducción de Tenant, Client ID y Secret.
-<img width="1086" height="329" alt="image" src="https://github.com/user-attachments/assets/6277f85d-1cab-4761-a748-b3bb9ef2f273" />
+<img width="auto" height="auto" alt="image" src="https://github.com/user-attachments/assets/6277f85d-1cab-4761-a748-b3bb9ef2f273" />
 
 ---
 
