@@ -13,7 +13,7 @@ Antes de ejecutar cualquier herramienta, asegúrate de cumplir con los requisito
 1.  **Registro de Aplicación:** Tener un *App Registration* en Azure/Entra ID con los permisos necesarios.
 2.  **Módulos:** Dependiendo del script, asegúrate de tener instalado el SDK correspondiente:
     * `Microsoft.Graph` (PowerShell)
-3.  **Autenticación:** Configura tus variables de entorno para `TenantId`, `ClientId` y `ClientSecret`.
+3.  **Autenticación:** Configura tus variables de entorno para `TenantId`, `ClientId`,`ClientSecret`.
 
 ---
 
