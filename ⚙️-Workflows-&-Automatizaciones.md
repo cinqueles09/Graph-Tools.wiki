@@ -1,5 +1,3 @@
-# ⚙️ Workflows & Automatizaciones
-
 En esta sección encontrarás el catálogo de herramientas disponibles en **Graph-tools**. Cada flujo está diseñado para resolver un reto específico de administración en el ecosistema Microsoft 365.
 
 ---
