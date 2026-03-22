@@ -12,7 +12,16 @@ Optimiza tu inventario eliminando dispositivos obsoletos o duplicados.
 
 ---
 
-### 📇 [Sincronización de GAL a Contactos](Sync-GALtoContacts)
+### 👯 [Limpieza de duplicados en Intune](Intune-Duplicate-Cleanup)
+Especialista en detectar y eliminar registros redundantes basados en hardware único.
+* **Objetivo:** Garantizar un inventario de Intune limpio preservando solo el registro con la sincronización más reciente.
+* **Lógica:** Validación por número de serie y confirmación manual.
+* **Trigger:** Manual
+* **Estado:** ✅ Operativo
+
+---
+
+### 📇 [Sincronización de GAL a contactos](Sync-GALtoContacts)
 Automatiza la visibilidad de la Global Address List directamente en los contactos personales de los usuarios.
 * **Objetivo:** Facilitar la identificación de llamadas y búsqueda de compañeros en dispositivos móviles (iOS/Android).
 * **Scope:** Usuarios seleccionados o toda la organización.
@@ -21,7 +30,7 @@ Automatiza la visibilidad de la Global Address List directamente en los contacto
 
 ---
 
-### 🏷️ [Etiquetado de Dispositivos por Atributos](Tag-DevicesByAttributes)
+### 🏷️ [Etiquetado de dispositivos por atributos](Tag-DevicesByAttributes)
 Asignación dinámica de nombres o etiquetas (ExtensionAttribute) basada en datos del perfil del usuario (Departamento, Ciudad, ExtensionAttribute, etc.).
 * **Objetivo:** Clasificar dispositivos en Intune automáticamente para aplicar políticas de cumplimiento, configuración, aplicaciones específicas.
 * **Lógica:** Cruce de datos entre `Get-MgUser` y `Get-MgDevice`.
