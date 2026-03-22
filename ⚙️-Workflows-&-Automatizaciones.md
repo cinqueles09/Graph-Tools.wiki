@@ -12,7 +12,7 @@ Optimiza tu inventario eliminando dispositivos obsoletos o duplicados.
 
 ---
 
-### 👯 [Limpieza de duplicados en Intune](👯 Limpieza de duplicados en Intune)
+### 👯 [Limpieza de duplicados en Intune](Intune-Duplicate-Cleanup)
 Especialista en detectar y eliminar registros redundantes basados en hardware único.
 * **Objetivo:** Garantizar un inventario de Intune limpio preservando solo el registro con la sincronización más reciente.
 * **Lógica:** Validación por número de serie y confirmación manual.
