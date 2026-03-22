@@ -57,4 +57,4 @@ Analiza equipos Windows/Apple que están en Entra ID pero no tienen gestión act
 
 
 
-[⬅️ Volver a Workflows](⚙️ Workflows & Automatizaciones)
+[⬅️ Volver a Workflows](⚙️-Workflows-&-Automatizaciones)
