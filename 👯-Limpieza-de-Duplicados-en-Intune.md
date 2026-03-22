@@ -1,5 +1,3 @@
-# 👯 Limpieza de Duplicados en Intune
-
 Esta herramienta especializada se encarga de sanear el inventario de Microsoft Intune eliminando registros redundantes que comparten el mismo **número de serie**, garantizando que las directivas y aplicaciones se reporten sobre el objeto correcto.
 
 ## 📖 Descripción del Proceso
