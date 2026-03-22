@@ -44,3 +44,6 @@ Al ejecutar el script, se solicitarán de forma interactiva los siguientes datos
 ### Paso 1: Ejecución del script
 ```powershell
 ./Intune_Duplicate_Cleanup.ps1
+```
+
+[⬅️ Volver a Workflows](⚙️-Workflows-&-Automatizaciones)
