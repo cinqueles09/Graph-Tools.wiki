@@ -1,43 +1,38 @@
-<img width="820" height="350" alt="Gemini_Generated_Image_dr26u8dr26u8dr26" src="https://github.com/user-attachments/assets/ed1dfdaf-9d85-45cd-a042-822f5d633969" />
+# 🛠️ Welcome to Graph-tools Wiki
 
-# 🛠️ Welcome to Graph‐tools Wiki
-Bienvenido a la documentación oficial de **Graph-tools**. Este repositorio nace con la misión de centralizar scripts, utilidades y automatizaciones que interactúan con **Microsoft Graph API** para hacernos la vida más fácil.
-
----
+> [!IMPORTANT]
+> **Graph-tools** es un ecosistema diseñado para centralizar scripts, utilidades y automatizaciones de alto impacto que interactúan con **Microsoft Graph API**, optimizando la administración de entornos Microsoft 365.
 
 ## 🚀 Inicio Rápido
 
-Antes de ejecutar cualquier herramienta, asegúrate de cumplir con los requisitos básicos:
+Antes de ejecutar cualquier herramienta, asegúrate de completar estos tres pilares fundamentales:
 
-1.  **Registro de Aplicación:** Tener un *App Registration* en Azure/Entra ID con los permisos necesarios.
-2.  **Módulos:** Dependiendo del script, asegúrate de tener instalado el SDK correspondiente:
-    * `Microsoft.Graph` (PowerShell)
-3.  **Autenticación:** Configura tus variables de entorno para `TenantId`, `ClientId`,`ClientSecret`.
-
----
+1. **🔐 [Registro de Aplicación](Setup-Guide):** Crea un *App Registration* en Entra ID y obtén tu `ClientId` y `ClientSecret`.
+2. **📦 Módulos Necesarios:** Instala el SDK oficial ejecutando `Install-Module Microsoft.Graph`.
+3. **🔑 Scopes de API:** Revisa la tabla de permisos en cada herramienta para asegurar el acceso correcto.
 
 ## 📂 Categorías de Herramientas
 
-Explora las herramientas disponibles según su ámbito de aplicación:
+Explora nuestro catálogo de soluciones según tu necesidad técnica:
 
-| Categoría | Descripción | Enlace |
+| Categoría | Descripción | Acceso Directo |
 | :--- | :--- | :--- |
-| **Identity & Users** | Gestión de usuarios, licencias y grupos dinámicos. | [[Users-Guide]] |
-| **Security & Compliance** | Auditoría de logs, alertas de seguridad y políticas. | [[Security-Tools]] |
-| **Reports & Analytics** | Extracción de datos de uso y reportes personalizados. | [[📊 Reporting & Auditoría]] |
-| **Automation Flow** | Scripts para procesos programados y automatizados. | [[⚙️ Workflows & Automatizaciones]] |
-
----
+| **Identity & Users** | Gestión avanzada de identidades, licencias y grupos dinámicos. | [📂 Ver Guía](Users-Guide) |
+| **Security & Compliance** | Auditoría de logs, higiene de Entra ID y alertas de seguridad. | [🛡️ Ver Herramientas](Security-Tools) |
+| **Reports & Analytics** | Extracción de telemetría y generación de dashboards interactivos. | [📊 Ver Reportes](Reporting) |
+| **Automation Flow** | Automatización de procesos recurrentes y limpieza de inventario. | [⚙️ Ver Workflows](Workflows) |
 
 ## 🛠️ Cómo Contribuir
 
-Si has creado una herramienta nueva y quieres integrarla:
-1. Crea una carpeta dentro del repo con el nombre de la herramienta.
-2. Incluye un archivo `README.md` específico para esa herramienta.
-3. Actualiza esta Wiki añadiendo el enlace en la categoría correspondiente.
+¿Tienes un script que ahorra tiempo? ¡Intégralo en la comunidad!
+1. **Estructura:** Crea una carpeta específica para tu herramienta.
+2. **Documentación:** Incluye un `README.md` siguiendo nuestra plantilla estándar.
+3. **Wiki:** Actualiza la tabla superior con el enlace correspondiente.
 
----
+## 📖 Recursos de Referencia
+* [🌐 Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) - Prueba tus queries antes de programarlas.
+* [📚 MS Graph Docs](https://learn.microsoft.com/en-us/graph/) - Documentación técnica oficial de Microsoft.
+* [📜 PowerShell SDK](https://learn.microsoft.com/en-us/powershell/microsoftgraph/get-started) - Guía rápida del módulo de Graph.
 
-## 📖 Recursos Útiles
-* [Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) - Para probar consultas en vivo.
-* [Documentación Oficial de MS Graph](https://learn.microsoft.com/en-us/graph/) - La biblia de la API.
+
+[⭐ Apoya el proyecto dándonos una estrella en GitHub](https://github.com/tu-usuario/tu-repo)
