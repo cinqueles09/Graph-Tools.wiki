@@ -4,6 +4,7 @@
 * [Workflows & Automaciones](Workflows)
   * [Limpieza Entra/Intune](Sync-EntraIntuneDevices)
   * [Limpieza Duplicados](Intune-Duplicate-Cleanup)
+  * [Update GAL Sync](Sync-GALtoContacts)
 
 ### 📊 Análisis
 * [Reporting & Auditoría](Reporting)
