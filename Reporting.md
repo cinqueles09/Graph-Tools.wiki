@@ -4,7 +4,7 @@ En esta sección encontrarás el catálogo de reportes avanzados de **Graph-tool
 
 ## 📈 Reportes disponibles
 
-### 🖥️ Informe interactivo de dispositivos (ReportInteractive)
+### 🖥️ [Informe interactivo de dispositivos] (ReportInteractive)
 Consolida en un unico panel visual la informacion dispersa entre los portales de administracion de dispositivos y el directorio activo.
 
 - **Objetivo:** Obtener una vision 360° del inventario, detectando discrepancias de registro y estados de cumplimiento.
