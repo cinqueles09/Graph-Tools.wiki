@@ -10,7 +10,9 @@ Cuando llegamos a un cliente nuevo (o hacemos una revisión periódica), necesit
 
 No modifica nada en el tenant. Solo lectura.
 
----
+> [!IMPORTANT]  
+> Este informe no sustituye a las plataformas oficiales de gestion (Intune, Entra ID y Azure).  
+> Su objetivo es ofrecer una vision resumida y consolidada de la informacion disponible.
 
 ## Requisitos previos
 
@@ -33,7 +35,6 @@ Antes de ejecutarlo necesitas tener preparado lo siguiente:
 
 > ⚠️ El Client Secret se solicita de forma segura mediante `-AsSecureString`. Nunca lo pongas hardcodeado en el script.
 
----
 
 ## Cómo ejecutarlo
 
@@ -57,8 +58,6 @@ El fichero generado sigue el formato:
 ```
 Assessment_EmpresaEjemplo_20260419.html
 ```
-
----
 
 ## Qué datos recoge
 
