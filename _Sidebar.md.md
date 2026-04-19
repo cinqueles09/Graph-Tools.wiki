@@ -8,7 +8,7 @@
 
 ### 📊 Análisis
 * [Reporting & Auditoría](Reporting)
-  * [Dashboard de Dispositivos](Device-Assessment-Report)
+  * [Intune + Entra ID Assessment Dashboard](ReportInteractive)
 
 ### 🛠️ Configuración
 * [Guía de Instalación](Setup-Guide)
