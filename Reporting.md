@@ -4,16 +4,16 @@ En esta sección encontrarás el catálogo de reportes avanzados de **Graph-tool
 
 ## 📈 Reportes disponibles
 
-### 🖥️ Informe interactivo de dispositivos (Intune & Entra ID)
-Consolida en un único panel visual la información dispersa entre los portales de administración de dispositivos y el directorio activo.
+### 🖥️ Informe interactivo de dispositivos (ReportInteractive)
+Consolida en un unico panel visual la informacion dispersa entre los portales de administracion de dispositivos y el directorio activo.
 
-* **Objetivo:** Obtener una visión 360° del inventario, detectando discrepancias de registro y estados de cumplimiento.
-* **Capacidades:** 
-    * **Filtros Dinámicos:** Segmentación por SO (Windows, iOS, Android, macOS).
-    * **Estado de Salud:** Visualización gráfica de cumplimiento (*Compliant* vs *Non-Compliant*).
-    * **Higiene de Datos:** Identificación de dispositivos "Stale" (inactivos) en Entra ID.
-* **Formato de salida:** Reporte HTML interactivo.
-* **Estado:** 📅 Próximamente
+- **Objetivo:** Obtener una vision 360° del inventario, detectando discrepancias de registro y estados de cumplimiento.
+- **Capacidades:**
+  - **Filtros dinamicos:** Segmentacion por SO (Windows, iOS, Android, macOS).
+  - **Estado de salud:** Visualizacion grafica de cumplimiento (*Compliant* vs *Non-Compliant*).
+  - **Higiene de datos:** Identificacion de dispositivos "Stale" (inactivos) en Entra ID.
+- **Formato de salida:** Reporte HTML interactivo.
+- **Estado:** ✅ Operativo
 
 ### 🔐 Auditoría de aplicaciones y permisos
 Analiza qué aplicaciones tienen permisos de lectura o escritura en todo el tenant y detecta privilegios excesivos o peligrosos.
