@@ -38,7 +38,7 @@ Antes de ejecutarlo necesitas tener preparado lo siguiente:
 ## Cómo ejecutarlo
 
 ```powershell
-.\Assessmentv1.ps1
+.\AuditBaseline.ps1
 ```
 
 El script es interactivo: te pedirá los datos por consola uno a uno.
