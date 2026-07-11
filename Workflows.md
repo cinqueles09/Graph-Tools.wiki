@@ -24,6 +24,14 @@ Automatiza la visibilidad de la Global Address List directamente en los contacto
 * **Trigger:** Manual o Programado (Azure Automation Account).
 * **Estado:** 📅 Próximamente
 
+### 📇 [Buscador de contactos](ContactLookup)
+Automatiza la visibilidad de la Lista Global de Direcciones (GAL) directamente en los contactos personales de los usuarios.
+
+* **Objetivo:** Buscar y verificar los datos de un contacto seleccionado dentro del buzón de un usuario para confirmar su existencia y validar la exactitud de su información. Esta utilidad complementa directamente a la herramienta de sincronización masiva de contactos en los buzones.
+* **Alcance (Scope):** Usuarios seleccionados.
+* **Ejecución (Trigger):** Manual (Ejecutable).
+* **Estado:** ✅ Operativo
+
 ### 🏷️ [Etiquetado de dispositivos por atributos](Tag-DevicesByAttributes)
 Asignación dinámica de nombres o etiquetas basada en datos del perfil del usuario (Departamento, Ciudad, etc.).
 * **Objetivo:** Clasificar dispositivos en Intune automáticamente para aplicar políticas de cumplimiento o configuración.
